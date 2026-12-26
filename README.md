@@ -19,7 +19,6 @@
 4. Click **Load unpacked** and select the folder that contains `manifest.json`.
 5. Refresh any tabs you already had open.
 
-Keep the folder where it is: Chrome loads hilex from it.
 
 ## Use
 
