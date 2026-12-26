@@ -4,9 +4,9 @@
   <p>Highlight any word on a page and see its definition in an onscreen overlay.</p>
 </div>
 
-<!-- IMAGE: main screenshot or GIF
+<!-- IMAGE: main screenshot or GIF -->
 <p align="center"><img src="images/demo.gif" alt="hilex turning a highlighted word into a definition" width="700"></p>
--->
+
 
 ## Install
 
@@ -26,12 +26,12 @@
 2. Press **Ctrl + Space**, or click the bubble, to open the definition.
 3. Press **Esc** or click elsewhere to close it.
 
-<!-- IMAGE: the bubble and the definition card side by side
+<!-- IMAGE: the bubble and the definition card side by side -->
 <p align="center">
   <img src="images/bubble.png" alt="Ctrl + Space bubble above a highlighted word" width="340">
   <img src="images/card.png" alt="Definition card" width="340">
 </p>
--->
+
 
 hilex does not work inside text boxes, embedded frames, or Chrome's own pages.
 
